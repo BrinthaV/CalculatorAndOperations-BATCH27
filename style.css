@@ -1,0 +1,51 @@
+
+.btn-pulsing {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.btn-zoom:hover
+{
+  background-color: white;
+}
+
+#clrResultBtn
+{
+  display: none;
+  margin: 20px;
+  background-color: black;
+  color: white;
+  
+}
+
+.display {
+  width: 100%;
+  height: 80px;
+  border: none;
+  background-color: #252525;
+  color: #fff;
+  text-align: right;
+  padding-right: 20px;
+  padding-left: 10px;
+  font-size: 2rem;
+}
+
+/*.calc-container
+{
+  display: grid;
+  grid-template-columns: repeat(6, 250px);
+}*/
+

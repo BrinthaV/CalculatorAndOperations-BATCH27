@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="nav-item">
+        <div class="card d-flex align-items-center justify-content-center fs-3 p-2" style="width:100px">
+            <a href="index.html" ><button type="back">Back</button> </a>
+        </div>
+    </nav>
+    <main class="container bg-body-secondary border rounded-5 rounded-5 text-center text-danger">
+        <h2>Simple Calculator</h2>
+        <div class="card position-absolute top-50 start-50 translate-middle border border-dark border-5 d-flex align-items-center justify-content-center fs-3" style="width:450px">
+            <div class="col justify-content-md-center w-100 p-2">
+                <input class="display" type="text" id="result" style="width:420px; height:50px" value="0" disabled >
+            </div>
+            <div class="col p-2">
+                <button id="clear" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="clearValue()">AC</button>
+                <button id="+/-" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="changeSign()"><span>&#177;</span></button>
+                <button id="%" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="calculatePercentage()">%</button>
+                <button id="/" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="display('&#247')"><span>&#247;</span></button>
+            </div>
+            <div class="col p-2">
+                <button id="7" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('7')">7</button>
+                <button id="8" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('8')">8</button>
+                <button id="9" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('9')">9</button>
+                <button id="multiply" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="display('*')">*</button>
+            </div>
+            <div class="col p-2">
+                <button id="4" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('4')">4</button>
+                <button id="5" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('5')">5</button>
+                <button id="6" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('6')">6</button>
+                <button id="subtract" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="display('-')">-</button>
+            </div>
+            <div class="col p-2">
+                <button id="1" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('1')">1</button>
+                <button id="2" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('2')">2</button>
+                <button id="3" class = "btn btn-dark rounded-pill fs-3" style="width:100px; height:50px" onclick="display('3')">3</button>
+                <button id="add" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="display('+')">+</button>
+            </div>
+            <div class="col p-2 align-self-start">
+                <button id="delete" class = "btn btn-secondary rounded-pill fs-3" style="width:100px; height:50px" onclick="deleteValue()">⌫</button>
+                <button id="0" class = "btn btn-dark rounded-pill fs-3" style="width:100px ; height:50px" onclick="display('0')">0</button>
+                <button id="." class = "btn btn-secondary rounded-pill fs-3" style="width:100px ; height:50px" onclick="display('.')">.</button>
+                <button id="equealTo" class = "btn btn-secondary rounded-pill fs-3" style="width:100px ; height:50px" onclick="evaluateOperation()">=</button>
+            </div>
+            <div class="col p-2">
+                <a href="scientificCalculator.html"><button id="scientific" class = "btn btn-secondary rounded-pill float-left" style="width:420px; height:50px"><i class="bi bi-calculator fs-4"></i></button></a>
+            </div>
+        </div>
+        
+    
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>

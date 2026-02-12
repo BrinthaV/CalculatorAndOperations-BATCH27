@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate-Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-body-secondary">
+        <div class="container-fluid navbar-collapse me-5 text-md-start w-25">
+            <a href="#" class="text-muted shadow-1-strong" style="text-decoration: none;"><img src="gradeCalcLogo.jpg" alt="gradeCalc" width="75"> Grade Calculator</a>
+        </div>
+        
+        <div class="collapse navbar-collapse w-50 d-flex align-items-center justify-content-center" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="gradeCalculator.html">
+                    <i class="bi bi-calculator"></i>Grade Calculator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="bmiCalculator.html">
+                    <img src="bmiIcon.jpg" width="30px">BMI Calculator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="simpleCalculator.html">
+                    <i class="bi bi-calculator" style="color: #007bff;"></i>Simple Calculator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="scientificCalculator.html">
+                    <img src="scientificIcon.jpg" width="30px"></i>Scientific Calculator</a>
+                </li>
+            </ul>
+        </div>
+        <div class="container-fluid navbar-collapse w-25 d-flex justify-content-end align-item-end">
+            <a href="guessChallenge.html"><button class="btn btn-zoom btn-lg border border-dark btn-block rounded-5 w-100" style="background-color: #3078c4;"><span style="font-style: italic; font-weight: 800; font-size: large;">Boring with Math? Come On..Let's Play Game</span></button></a>
+        </div>
+    </nav>
+    <section class="banner">
+        <div class="image-container bg-image object-fit-cover border rounded text-center shadow-1-strong mb-3rounded text-dark">
+            <div class="container-fluid navbar-collapse">
+                <h1 class="fs-1; text-dark border rounded" style = "background: linear-gradient(90deg,#3078c4 0%, #455765 80%);"> Grade Calculator</h1>
+            </div>
+            <div class="row m-2">
+                <div class="col-1 rounded-5 d-grid" >
+                    <!-- Facebook -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #3b5998;" href="#!" role="button">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <!-- Twitter -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #55acee;" href="#!" role="button">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <!-- Google -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #dd4b39;" href="#!" role="button">
+                        <i class="fab fa-google"></i>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #ac2bac;" href="#!" role="button">
+                    <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <!-- Linkedin -->
+                    <a data-ripple-init class="btn btn-primary rounded-circle" style="background-color: #0082ca;" href="#!" role="button">
+                    <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <!-- Youtube -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #ed302f;" href="#!" role="button">
+                    <i class="fab fa-youtube"></i>
+                    </a>
+
+                    <!-- Github -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #333333;" href="#!" role="button">
+                    <i class="fab fa-github"></i>
+                    </a>
+
+                    <!-- Whatsapp -->
+                    <a data-mdb-ripple-init class="btn btn-primary rounded-circle" style="background-color: #25d366;" href="#!" role="button">
+                    <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="col m-5 mb-5">
+                    <p class="text-md-start m-3">This simple and easy-to-use grade calculator will help you calculate your letter or percentage grades for each class, so you will be aware of your current educational progress. If you need to save the results of your grades, you can download the pdf file or save the data in the browser so that the next time you do not have to fill in all the fields again.</p>
+                    <a href="gradeCalculator.html"><button type="button" class="btn btn-pulsing" style="background-color: #3078c4;"> 
+                        Calculate your Grade ->
+                    </button></a><br><br>
+                    <button type="button" class="btn btn-pulsing" id="resultPrompt" style="background-color: #3078c4;" onclick="validateInPrompt()"> 
+                        Calculate your Grade in Prompt->
+                    </button> <br><br>
+                    <div id="promptRes">
+                    </div><br><br>
+                    <button id="clrResultBtn" onclick()="clearPromptResult()">Clear</button>                                                                           
+                </div>
+                <div class="col">
+                    <img src="gradecalcimg.jpg" alt="banner" width="500" height="500">
+                </div>
+            </div>
+        </div> 
+    </section>
+    <div class="container">
+        <h2 class="fs-2 text-center">About Grade Calculator</h2>
+        <div class="row d-flex align-items-center justify-content-center">
+            <div class="col-2">
+                <img src="gradeCalcLogo.jpg" width="100%">
+            </div>
+            <div class="col-6">
+                <p>The Grade calculator will be useful for students to accurately calculate grades during the semester, as well as to calculate the required number of grades to the desired grade on the final exam. We have made the most convenient and free calculator that will help improve your grades.</p>
+            </div>
+        </div>
+        <div class="container bg-body-secondary text-center">
+            <div class="fs-4"> 
+               How would you Rate Us? 
+            <ul class="rating">
+                <li class="fa fa-star checked" data-value="1"></li>
+                <li class="fa fa-star checked" data-value="2"></li>
+                <li class="fa fa-star checked" data-value="3"></li>
+                <li class="fa fa-star checked" data-value="4"></li>
+                <li class="fa fa-star" data-value="5"></li>
+            </ul>
+            
+        </div>
+
+        <script>
+            //To display Prompt Calculated Value
+            const resultPrompt = document.getElementById('resultPrompt');
+            function clickHandler(){
+                const clrResultBtn = document.getElementById('clrResultBtn');
+                if (clrResultBtn.style.display == "block") {
+                    clrResultBtn.style.display = "none";
+                }
+                else {
+                    clrResultBtn.style.display = "block";
+                    clrResultBtn.style.alignItems = "cent"
+                }
+            }
+            resultPrompt.addEventListener('click', clickHandler);
+
+            //To Clear Promte Value
+            function clearPromptResult(){
+                document.getElementById("promptRes").innerHTML="";
+                clrResultBtn.style.display = "none";
+            }
+            clrResultBtn.addEventListener('click',clearPromptResult)
+
+            //To display Rating feedback
+            document.querySelectorAll('.rating .fa').forEach(star => 
+            {
+                star.addEventListener('click', function() {
+                let rating = this.getAttribute('data-value');
+                    if(rating <= 3){
+                        alert('You rated: ' + rating + ". Please share your comments to improve better");
+                    }else{
+                        alert('You rated: ' + rating);
+                    }
+                });
+            });
+            </script>
+        </div>
+    </div>
+
+    <footer class="bg-body-tertiary text-center">
+        <!-- Grid container -->
+        <div class="container p-4"></div>
+        <!-- Grid container -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2020 Copyright:
+            <a class="text-body" href="#">gradeCalculator.com</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+    
+    <script src="index.js"></script>
+</body>
+</html>

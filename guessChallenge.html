@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Challenge</title>
+    <link rel="stylesheet" href="guessStyle.css">
+   <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>-->
+</head>
+<body>
+    <div class="main" style="display:flex; flex-direction: row;">
+        <div class="back-container">
+                <a  href="index.html" ><button class="backBtn" type="back">Back</button> </a>
+        </div>
+        <div class="instruction-contaioner">
+            <h2>Instructions</h2>
+            <ul class="list" style="text-align: left;">
+                <li>Enter the range of numbers you want the target number to be between, and press Set Target Range button</li>
+                <li>Press Yes once you set the target Range. 
+                <li>Enter your guess</li>
+                <li>Press I'm Done!!! Please Validate button</li>
+                <li>You will be given with 3 chances</li>
+                <li>See if your guess is too high or too low Change your guessThe app will tell you when you are right, and how many guesses you completed</li>
+                <li>Press Restart to play again</li>
+            </ul>
+        </div>
+        <div class="main-container">
+            <div id="heading" style=" margin-top:10px">
+                <label>Guess My Number</label>
+                <h3> Guess a Random Number</h3><br>
+            </div>
+        
+            
+            <div class="wrapper">
+                <a class="button" onclick="enableRange()"><span>Set Target Range!</span></a>
+            </div>
+
+            <div class="range">
+                <label>Range From:<input id="box1" type="number" disabled></label>
+                <label>Range Till:<input id="box2" type="number" disabled></label>
+            </div>
+            
+            <div class="target">
+                <label>Done with Target Setting ?</label>
+                <button id="targetBtn" onclick="setRandomNumber()">Yes</button>
+                <button id="targetBtn" onclick="askToEnterGuess()">No</button><br>
+            </div>
+            <div id="rangeInfo" style="padding: 20px;"></div>
+            <div class="guess">
+            <label>Enter the Number you want to Guess:<input id="guessBox" type="number" style="border-color: purple;" disabled></label>
+            </div>
+            <div class="wrapper">
+            <a id="doneBtn" class="button" onclick="validate()" style="width:100%"><span>I m Done!!! Please Validate!!!</span></a>
+            </div>
+            <div id="GuessInfo">
+                <table id="tableDesign">
+                    <thead>
+                        <tr>
+                            <th>Guessed No</th>
+                            <th>No.of Guesses</th>
+                            <th>Hint</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <!--Result Display Here-->
+                    </tbody>
+                </table>
+                <div id="messageInfo"></div>
+                <div id="guessNo"></div>
+            </div>
+        </div>
+    
+    </div>
+         
+    <script>
+        window.onload = function() {
+            document.getElementById('GuessInfo').style.display = "none"; // Hide the table during onload
+        };
+    </script>
+    <script src="guessScript.js"></script>
+</body>
+</html>

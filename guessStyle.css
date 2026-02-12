@@ -1,0 +1,168 @@
+body
+{
+   background-image: url('guessBg.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 42vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    z-index: -1;
+}
+
+.main-container
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 800px;
+    height: 300px;
+    position: relative;
+    justify-content: space-between;
+}
+
+#heading label
+{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:xx-large;
+    font-weight: bolder;
+    color: brown;
+    padding: 10px;
+}
+
+/*.wrapper{
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}*/
+
+.button{
+  display: block;
+  width: 200px;
+  height: 40px;
+  line-height: 40px;
+  font-size: 18px;
+  font-family: sans-serif;
+  text-decoration: none;
+  color: #333;
+  border: 2px solid #333;
+  letter-spacing: 2px;
+  text-align: center;
+  position: relative;
+  transition: all .35s;
+}
+
+.button span{
+  position: relative;
+  z-index: 2;
+}
+
+.button:after{
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: purple;
+  transition: all .35s;
+}
+
+.button:hover{
+    color: #fff;
+    cursor: pointer;
+}
+
+.button:hover:after{
+  width: 100%;
+}
+
+.range
+{
+    font-size: larger;
+    padding: 10px;
+}
+
+#box1, #box2, #guessBox
+{
+    width: 20%;
+    height: 100%;
+}
+
+#targetBtn
+{
+    padding:10px;
+    background-color: black;
+    color: wheat;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: x-large;
+    border: 3px solid whitesmoke;
+    border-radius: 12px;
+}
+
+#targetBtn:hover{
+    color: black;
+    background-color: white;
+    cursor: pointer;
+    opacity: 0.5;
+    border:2px solid black;
+}
+
+.guess
+{
+    padding: 10px;
+    color: rgb(47, 45, 159);
+    font-size: x-large;
+    font-weight: bold;
+}
+
+table, th, tr {
+    padding:10px;
+    width:50rem;
+    border: 1px solid black;
+}
+
+td 
+{
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.main
+{
+    display:flex; 
+    flex-direction: row;
+    /*justify-content: space-evenly;*/
+    height: 100%;
+}
+
+.back-container
+{
+    width:100px;
+}
+
+.backBtn
+{
+    width: 80%;
+    height: 20%;
+    background-color: gray;
+    cursor: pointer;
+    font-size: larger;
+}
+
+.instruction-contaioner
+{
+    width:15%; 
+    height: 233%;
+    align-items: center;
+    justify-content: center;
+    /*border: 2px solid black;*/
+    background-color: purple;
+}

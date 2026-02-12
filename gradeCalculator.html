@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gradeCalculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="nav-item">
+        <div class="card d-flex align-items-center justify-content-center fs-4 p-2" style="width:100px">
+            <a href="index.html" ><button type="back">Back</button> </a>
+        </div>
+    </nav>
+    <main class="container bg-body-secondary border rounded-5 mt-5">
+        <div class="container border border-secondary text-center text-danger mt-5 mb-5">
+            <h2>Grade Calculator</h2>
+            <table class="table table-bordered table-dark">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Marks</th>
+                        <th scope="col">Percentage</th>
+                        <th scope="col">Remove</th>
+                    </tr>
+                </thead>
+                <tbody>
+                
+                    <tr>
+                        <th scope="row">1</th>
+                        <td><input type="text" id="subject" value="Maths" readonly></td>
+                        <td><input type="number" placeholder="/100" id="mathMark" onchange="calculateMathPercentage()"></td>
+                        <td class="w-50"><input type="text" placeholder="%" id="mathPercentage"></td>
+                        <td><button class="btn btn-primary" id="math" onclick="clearInputField(this.id)">Clear</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td><input type="text" id="subject" value="English" readonly></td>
+                        <td><input type="number" placeholder="/100" id="engMark" onchange="calculateEngPercentage()"></td>
+                        <td><input type="text" placeholder="%" id="engPercentage"></td>
+                        <td><button class="btn btn-primary" id="eng" onclick="clearInputField(this.id)">Clear</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td><input type="text" id="subject" value="Science" readonly></td>
+                        <td><input type="number" placeholder="/100" id="sciMark" onchange="calculateSciPercentage()"></td>
+                        <td ><input type="text" placeholder="%" id="sciPercentage"></td>
+                        <td><button class="btn btn-primary" id="sci" onclick="clearInputField(this.id)">Clear</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">4</th>
+                        <td><input type="text" id="subject" value="SocialStudies" readonly></td>
+                        <td><input type="number" placeholder="/100" id="socMark" onchange="calculateSocPercentage()"></td>
+                        <td><input type="text"  placeholder="%" id="socPercentage"></td>
+                        <td><button class="btn btn-primary" id="soc" onclick="clearInputField(this.id)">Clear</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5</th>
+                        <td><input type="text" id="subject" value="ComputerScience" readonly></td>
+                        <td><input type="number" placeholder="/100" id="compMark" onchange="calculateCompPercentage()"></td>
+                        <td><input type="text" placeholder="%" id="compPercentage"></td>
+                        <td><button class="btn btn-primary" id="comp" onclick="clearInputField(this.id)">Clear</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="2">6</th>
+                        <td colspan="2" rowspan="2"><button type="clear" class="btn btn-primary" onclick="validateMarks()">Calculate Result</button></td>
+                        <td rowspan="2" id="calcMark"></td>
+                        <td rowspan="2"><button type="clear" class="btn btn-primary"id="res" onclick="clearInputField(this.id)">Clear Result</button></td>
+                    </tr>
+                    <tr>
+                        
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
